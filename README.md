@@ -95,10 +95,6 @@ php artisan test
 
 Tests : inscription, connexion, déconnexion, rôles, restrictions des produits, propriété des commandes, capacités et intégrité des relations.
 
-## Choix techniques et limites
+<img width="626" height="434" alt="image" src="https://github.com/user-attachments/assets/dce5c969-5b33-4bf0-97ac-edf3ae35517f" />
+<img width="771" height="416" alt="image" src="https://github.com/user-attachments/assets/22210356-d2b7-48ba-887d-c2d2e921c9b0" />
 
-- Le projet reprend Laravel 10 spécifié dans le lab précédent ; il est destiné au laboratoire local, pas à une mise en production.
-- Le lien clients.user_id est ajouté pour vérifier correctement l'appartenance d'une commande. Les identifiants de Client et User ne doivent pas être comparés directement.
-- L'inscription ne permet jamais de choisir le rôle ADMIN.
-- Le dossier vendor et composer.lock ne sont pas inclus : composer install doit télécharger les dépendances et créer le verrou.
-- PHP et Composer n'étaient pas disponibles dans l'environnement de préparation de cette archive. Le projet n'a donc pas été exécuté ni soumis aux tests réels ici.
